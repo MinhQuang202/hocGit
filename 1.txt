@@ -1,2 +1,8 @@
 màu xanh có chữ U , là những file vừa mới tạo mình chưa đẩy lên github
 
+màu xanh có chữ A thì là những file sẽ đươc up lên 
+
+màu vàng chữ M là những file mình git add . rồi song mình lại vào thay đổi nội dung bên trong
+
+
+
