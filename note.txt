@@ -30,3 +30,9 @@ git branch -M main : chuyển sang nhánh main đứng
 
 
 khi push :  push git push -u origin main
+
+
+trong môi trường thực tế ko chỉ có duy nhất 1 nhánh mà 
+
+
+tạo nhánh
