@@ -1,0 +1,32 @@
+github: kho để mà lưu code
+repositories : thư mục mới , lưu code trong thư mục này , có nhiều repo tron 1 github
+
+read me là gì trong github
+
+
+có thư mục để lưu rồi , cần phải kế nooiscais máy tính của mình cái code ở máy , tới repo ĐSO Ở GITHUB
+
+====> GIT
+==> git là môi trường ở trên máy của mình để kết nối tới trang github.com
+--> môi trường nên nó ẩn dưới thôi
+
+
+git init: khởi tạo môi trường git ở máy , có thể gõ lệnh commit push ....
+
+kết nối ở máy tới repo trên github
+git remote add origin https://github.com/macquangminh2021050444/hocGitHub.git
+
+
+đẩy file note.txt lên trên github
+
+git add . -- xác định tất cả những file ở thư mục này sẽ được đẩy lên
+
+ git commit -m "đẩy file note.txt lên"
+
+
+nhánh là gì : 
+
+git branch -M main : chuyển sang nhánh main đứng
+
+
+khi push :  push git push -u origin main
